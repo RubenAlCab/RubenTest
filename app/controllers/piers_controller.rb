@@ -24,13 +24,11 @@ class PiersController < ApplicationController
     end
 
     def index
-        @piers = Pier.all.order(id: :desc)
+        @pier = Pier.all.order(id: :desc)
     end
     def show
         
-        #@piers = Pier.find(params[:id]).decorate
-        # Cambiar a singular
-        pier = Pier.find(params[:id])
-        @pier = ::Decorators::PierDecorator.decorate(pier)
+        @pier = Pier.find(params[:id]).decorate
+
     end
 end
