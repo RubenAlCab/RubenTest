@@ -1,0 +1,13 @@
+<html>
+<head>
+    <title> Pagina de prueba</title>
+</head>
+<body>
+    <h1>Aqui tenemos todos los puertos registrados con su estado actual</h1>
+    <ul>
+        <% @piers.each_with_index do |pier, index| %>
+            <li> Pier <%= pier.pier_number %> Estado: <%= pier.state %> <%= index %></li>
+        <% end %>
+    </ul>
+</body>
+</html>
